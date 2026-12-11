@@ -8,3 +8,4 @@
 * **Downside risk** (riesgo a la baja / exposición a pérdidas)
 * **Pre-committed frameworks** (marcos de decisión definidos de antemano)
 * **In hindsight** (en retrospectiva / con el diario del lunes)
+* **Pervasive** (penetrante) [per vei siv]
